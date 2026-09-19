@@ -1,0 +1,27 @@
+# Checkpoints & Model Outputs
+resultado_finetuning_32b/
+adapter_ciberseguridad_32b/
+merged_model_32b/
+dolphin-32b-model/
+*.gguf
+*.bin
+*.safetensors
+
+# Datasets
+*.jsonl
+*.parquet
+
+# Python cache & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
